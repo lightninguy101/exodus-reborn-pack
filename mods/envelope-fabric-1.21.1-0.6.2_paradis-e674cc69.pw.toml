@@ -1,0 +1,8 @@
+name = "envelope-fabric-1.21.1-0.6.2+paradis"
+filename = "envelope-fabric-1.21.1-0.6.2+paradis.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/e674cc698599-envelope-fabric-1.21.1-0.6.2_paradis.jar"
+hash-format = "sha1"
+hash = "e674cc698599ab06b482649776deadf058450bc0"

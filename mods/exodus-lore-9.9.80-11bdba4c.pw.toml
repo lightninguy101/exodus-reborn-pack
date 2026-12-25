@@ -1,0 +1,8 @@
+name = "exodus-lore-9.9.80"
+filename = "exodus-lore-9.9.80.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/11bdba4cff76-exodus-lore-9.9.80.jar"
+hash-format = "sha1"
+hash = "11bdba4cff763640d96dca56564938c0c1c02e73"

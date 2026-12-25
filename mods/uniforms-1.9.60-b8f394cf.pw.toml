@@ -1,0 +1,8 @@
+name = "uniforms-1.9.60"
+filename = "uniforms-1.9.60.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/b8f394cfc9a9-uniforms-1.9.60.jar"
+hash-format = "sha1"
+hash = "b8f394cfc9a9077d5cd422c8afa1c5826cf41d83"

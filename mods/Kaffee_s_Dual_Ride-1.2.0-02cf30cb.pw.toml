@@ -1,0 +1,8 @@
+name = "Kaffee's_Dual_Ride-1.2.0"
+filename = "Kaffee's_Dual_Ride-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dv1QW2PN/versions/gnqBt20q/Kaffee%27s_Dual_Ride-1.2.0.jar"
+hash-format = "sha512"
+hash = "dc8104096f1d5c3b3eb11b05549db114dae9b10fa25a5386aae53cb812e6e27fba3c272f58aca4450f83cbbd9f1e70fd6e3154b159a6172b40ef8c9440cda288"

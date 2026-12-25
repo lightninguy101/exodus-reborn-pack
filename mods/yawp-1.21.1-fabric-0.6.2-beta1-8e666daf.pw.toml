@@ -1,0 +1,8 @@
+name = "yawp-1.21.1-fabric-0.6.2-beta1"
+filename = "yawp-1.21.1-fabric-0.6.2-beta1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/py6EMmAJ/versions/fxp89mBL/yawp-1.21.1-fabric-0.6.2-beta1.jar"
+hash-format = "sha512"
+hash = "bb53ab327e7838f6979d2b68e8b265c24fabceda3beb64f3c0c8407796310ae65b114dac67dbbf911277bdd6813580a7c2a708e8dee330dfeed0f04aecf17088"

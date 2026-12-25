@@ -1,0 +1,12 @@
+name = "Exodus Reborn"
+version = "2026.12.25-1908"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ba3fc4b077035d9e1e54f73a70297320c5d4b3e2fd4a706511eb72a1bd15fc4d"
+
+[versions]
+minecraft = "1.21.1"
+fabric = "0.20.1"

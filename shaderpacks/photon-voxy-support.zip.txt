@@ -1,0 +1,4 @@
+#Tue Mar 03 04:04:39 AEDT 2026
+COLORED_LIGHTS=true
+DOF=true
+MOON_I=2.00

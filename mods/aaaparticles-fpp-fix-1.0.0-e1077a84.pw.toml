@@ -1,0 +1,8 @@
+name = "aaaparticles-fpp-fix-1.0.0"
+filename = "aaaparticles-fpp-fix-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/e1077a84bbd6-aaaparticles-fpp-fix-1.0.0.jar"
+hash-format = "sha1"
+hash = "e1077a84bbd62ee9da7841fec943af332f9cc1ad"

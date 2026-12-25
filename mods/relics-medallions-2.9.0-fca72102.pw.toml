@@ -1,0 +1,8 @@
+name = "relics-medallions-2.9.0"
+filename = "relics-medallions-2.9.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/fca72102184d-relics-medallions-2.9.0.jar"
+hash-format = "sha1"
+hash = "fca72102184decf72dd971f7ba35b67b25a9af45"

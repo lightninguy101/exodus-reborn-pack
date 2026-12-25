@@ -1,0 +1,17 @@
+{
+  "gearUpAnimation": false,
+  "noSnowZones": [
+    {
+      "name": "Training Corps camp",
+      "x": 6030,
+      "z": 1080,
+      "radius": 450
+    },
+    {
+      "name": "Training Corps grounds",
+      "x": 6100,
+      "z": 1430,
+      "radius": 1070
+    }
+  ]
+}

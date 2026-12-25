@@ -1,0 +1,8 @@
+name = "supplementaries-fabric-1.21.1-3.7.2-sodiumfix"
+filename = "supplementaries-fabric-1.21.1-3.7.2-sodiumfix.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/ba03c533bdbe-supplementaries-fabric-1.21.1-3.7.2-sodiumfix.jar"
+hash-format = "sha1"
+hash = "ba03c533bdbe154512cb2604898972c73bf40c4f"

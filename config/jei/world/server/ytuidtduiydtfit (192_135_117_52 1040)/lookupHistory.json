@@ -1,0 +1,16 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"immersive_melodies:flute"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"supplementaries:flute"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"evenmoreinstruments:didgeridoo_note_block_instrument"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"evenmoreinstruments:snare_note_block_instrument"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"evenmoreinstruments:harp_note_block_instrument"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"evenmoreinstruments:xylophone_note_block_instrument"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedbackpacks:stack_upgrade_tier_1"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedbackpacks:stack_upgrade_tier_2"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedbackpacks:stack_upgrade_tier_3"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dannys-aot:ultrahard_steel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dannys-aot:handcuffs"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dannys-aot:iceburst_furnace"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dannys-aot:hardened_iron_bamboo"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

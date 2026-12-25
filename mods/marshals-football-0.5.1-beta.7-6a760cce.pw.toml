@@ -1,0 +1,8 @@
+name = "marshals-football-0.5.1-beta.7"
+filename = "marshals-football-0.5.1-beta.7.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/6a760cceeec9-marshals-football-0.5.1-beta.7.jar"
+hash-format = "sha1"
+hash = "6a760cceeec9ad722f77bf8efa3a61bff5b53cca"

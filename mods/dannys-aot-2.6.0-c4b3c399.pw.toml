@@ -1,0 +1,8 @@
+name = "dannys-aot-2.6.0"
+filename = "dannys-aot-2.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7x3oDLDY/versions/wVVBnoyu/dannys-aot-2.6.0.jar"
+hash-format = "sha512"
+hash = "99ce50b0eaaec75de513b8dc90691b3762677cbb28875d4db9854304f30648a6dd18f07ac57c0f3c2d7172bac9b9b6146457c00495c1623bd1f101a5cd08f1fb"

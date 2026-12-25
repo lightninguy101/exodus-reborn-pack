@@ -1,0 +1,8 @@
+name = "DAOT-Barrels-1.0.1"
+filename = "DAOT-Barrels-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/1c9f031e8868-DAOT-Barrels-1.0.1.jar"
+hash-format = "sha1"
+hash = "1c9f031e8868421e39312b00dee8ced94627dc4c"

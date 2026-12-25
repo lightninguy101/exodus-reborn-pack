@@ -1,0 +1,138 @@
+{
+  "_read_me": [
+    "Where a new character first stands in each district, and where the Training Corps camp is.",
+    "Edit, then /onboarding v3 reload. A district left out here keeps the spawn in exodus_onboarding_v3_shots.json.",
+    "x y z: feet on the ground. yaw: which way they face (0 south, 90 west, 180 north, -90 east).",
+    "Each spot stands in the gate square, 6 blocks out from the notice board, facing the board and the town.",
+    "Checked 27 Oct on world_d: solid floor 3 by 3, two clear blocks, no water within 2, open sky above.",
+    "flyBack and flyUp: where the arrival camera starts, blocks behind and above the spot (40 and 70 if left out).",
+    "line: one line shown to a new civilian when they land. Leave it empty for none.",
+    "camp: the Training Corps camp arrival (x y z yaw). Used when staff have not set one with /onboarding settcarrival."
+  ],
+  "camp": [6078.5, 77, 1184.5, 167.6],
+  "campDimension": "dannys-aot:paradis",
+  "spots": [
+    {
+      "district": "trost",
+      "name": "Trost",
+      "x": -0.5,
+      "y": 76,
+      "z": 8260.5,
+      "yaw": 180.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work.",
+      "flyBack": 40,
+      "flyUp": 90
+    },
+    {
+      "district": "karanes",
+      "name": "Karanes",
+      "x": 8300.5,
+      "y": 71,
+      "z": 2.5,
+      "yaw": 90.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    },
+    {
+      "district": "krovla",
+      "name": "Krovla",
+      "x": -8298.5,
+      "y": 71,
+      "z": -0.5,
+      "yaw": -90.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    },
+    {
+      "district": "utopia",
+      "name": "Utopia",
+      "x": 1.5,
+      "y": 87,
+      "z": -8298.5,
+      "yaw": 0.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    },
+    {
+      "district": "stohess",
+      "name": "Stohess",
+      "x": 2299.5,
+      "y": 73,
+      "z": 0.5,
+      "yaw": 90.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    },
+    {
+      "district": "ehrmich",
+      "name": "Ehrmich",
+      "x": -0.5,
+      "y": 75,
+      "z": 2300.5,
+      "yaw": 180.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    },
+    {
+      "district": "orvud",
+      "name": "Orvud",
+      "x": 0.5,
+      "y": 69,
+      "z": -2298.5,
+      "yaw": 0.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    },
+    {
+      "district": "yarckel",
+      "name": "Yarckel",
+      "x": -2298.5,
+      "y": 77,
+      "z": 0.5,
+      "yaw": -90.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    },
+    {
+      "district": "shiganshina",
+      "name": "Shiganshina",
+      "x": -0.5,
+      "y": 103,
+      "z": 17878.5,
+      "yaw": 180.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    },
+    {
+      "district": "hoist",
+      "name": "Hoist",
+      "x": 17899.5,
+      "y": 92,
+      "z": 0.5,
+      "yaw": 90.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    },
+    {
+      "district": "quinta",
+      "name": "Quinta",
+      "x": -17898.5,
+      "y": 96,
+      "z": -1.5,
+      "yaw": -90.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    },
+    {
+      "district": "luculia",
+      "name": "Luculia",
+      "x": 1.5,
+      "y": 160,
+      "z": -17898.5,
+      "yaw": 0.0,
+      "faces": "the notice board and the town",
+      "line": "The notice board in front of you has work."
+    }
+  ]
+}

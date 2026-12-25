@@ -1,0 +1,8 @@
+name = "scholar-fabric-1.21.1-1.2.3"
+filename = "scholar-fabric-1.21.1-1.2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fX4dIQCo/versions/35rEDgt4/scholar-fabric-1.21.1-1.2.3.jar"
+hash-format = "sha512"
+hash = "6ee2329e1171c4a7bd838b65f919981946b3a803f81f5257d1db2b060fe469cc4c5e78e66dfdcb288d93aa6b969b5adf03e8c0339e7f4de2419b4eaeb6513ce6"

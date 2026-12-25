@@ -1,0 +1,8 @@
+name = "exodus-titanfight-0.1.0-22dec-l"
+filename = "exodus-titanfight-0.1.0-22dec-l.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/ace60bc833f9-exodus-titanfight-0.1.0-22dec-l.jar"
+hash-format = "sha1"
+hash = "ace60bc833f926f28cf320113d9418ed97ca2936"

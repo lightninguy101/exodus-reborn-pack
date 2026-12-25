@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "dimension": "dannys-aot:paradis",
+  "roomX": 26000,
+  "roomY": 230,
+  "roomZ": 26000,
+  "cadetReadyTicks": 144000,
+  "arrivalWatchdogSeconds": 15,
+  "campFirst": true,
+  "settleRemindTicks": 72000
+}

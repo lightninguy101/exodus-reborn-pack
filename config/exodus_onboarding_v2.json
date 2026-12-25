@@ -1,0 +1,460 @@
+{
+  "enabled": false,
+  "dimension": "dannys-aot:paradis",
+  "intro": [
+    {
+      "from": {
+        "x": -104.5,
+        "y": 132.0,
+        "z": 17795.4,
+        "lookAt": [
+          -93.0,
+          108.0,
+          17857.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "drift": 24.0,
+      "sink": 4.0,
+      "ticks": 240
+    },
+    {
+      "from": {
+        "x": 60.0,
+        "y": 115.0,
+        "z": 8050.0,
+        "lookAt": [
+          0.0,
+          80.0,
+          7900.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "drift": 24.0,
+      "sink": 4.0,
+      "ticks": 240
+    },
+    {
+      "from": {
+        "x": 7718.6,
+        "y": 114.0,
+        "z": -170.8,
+        "lookAt": [
+          7656.0,
+          90.0,
+          -170.5
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "drift": 24.0,
+      "sink": 4.0,
+      "ticks": 240
+    },
+    {
+      "from": {
+        "x": 2170.4,
+        "y": 102.0,
+        "z": -91.6,
+        "lookAt": [
+          2200.5,
+          78.0,
+          -146.5
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "drift": 24.0,
+      "sink": 4.0,
+      "ticks": 240
+    }
+  ],
+  "districts": [
+    {
+      "id": "stohess",
+      "name": "Stohess",
+      "wall": "wall sina · the east",
+      "blurb": "Seat of the Military Police. A courthouse, a grand plaza and quiet houses round open courtyards.",
+      "centreX": 1921,
+      "centreZ": 0,
+      "film": {
+        "x": 2170.4,
+        "y": 102.0,
+        "z": -91.6,
+        "lookAt": [
+          2200.5,
+          78.0,
+          -146.5
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": 1960.5,
+        "y": 73.0,
+        "z": -11.5,
+        "lookAt": [
+          1990.0,
+          75.0,
+          -12.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "ehrmich",
+      "name": "Ehrmich",
+      "wall": "wall sina · the south",
+      "blurb": "The Church of the Walls. Pilgrims, bells and the cathedral spire.",
+      "centreX": 0,
+      "centreZ": 1921,
+      "film": {
+        "x": -337.1,
+        "y": 104.0,
+        "z": 1652.7,
+        "lookAt": [
+          -352.5,
+          80.0,
+          1592.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": -11.5,
+        "y": 75.0,
+        "z": 1960.5,
+        "lookAt": [
+          -12.0,
+          77.0,
+          1990.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "orvud",
+      "name": "Orvud",
+      "wall": "wall sina · the north",
+      "blurb": "A town that lives for its festivals, with lanterns on every canal.",
+      "centreX": 0,
+      "centreZ": -1921,
+      "film": {
+        "x": 115.1,
+        "y": 98.0,
+        "z": -1763.7,
+        "lookAt": [
+          107.5,
+          74.0,
+          -1701.5
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": -11.5,
+        "y": 69.0,
+        "z": -1981.5,
+        "lookAt": [
+          -12.0,
+          71.0,
+          -2012.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "yarckel",
+      "name": "Yarckel",
+      "wall": "wall sina · the west",
+      "blurb": "Where the walls keep their money. Guild halls, a vault and canal warehouses.",
+      "centreX": -1921,
+      "centreZ": 0,
+      "film": {
+        "x": -1869.5,
+        "y": 127.0,
+        "z": -298.8,
+        "lookAt": [
+          -1819.5,
+          103.0,
+          -336.5
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": -1983.5,
+        "y": 77.0,
+        "z": -3.5,
+        "lookAt": [
+          -2014.0,
+          79.0,
+          -4.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "trost",
+      "name": "Trost",
+      "wall": "wall rose · the south",
+      "blurb": "The southern gate. Soldiers, inns and the gate everyone remembers. The Garrison holds the wall here.",
+      "centreX": 0,
+      "centreZ": 7887,
+      "film": {
+        "x": 60.0,
+        "y": 115.0,
+        "z": 8050.0,
+        "lookAt": [
+          0.0,
+          80.0,
+          7900.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": -56.5,
+        "y": 76.0,
+        "z": 7910.5,
+        "lookAt": [
+          -27.0,
+          78.0,
+          7910.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "karanes",
+      "name": "Karanes",
+      "wall": "wall rose · the east",
+      "blurb": "Where expeditions muster. The Survey Corps rides out from here.",
+      "centreX": 7921,
+      "centreZ": 0,
+      "film": {
+        "x": 7725.4,
+        "y": 100.0,
+        "z": 119.4,
+        "lookAt": [
+          7663.5,
+          76.0,
+          109.5
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": 7960.5,
+        "y": 71.0,
+        "z": -1.5,
+        "lookAt": [
+          7990.0,
+          73.0,
+          -2.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "krovla",
+      "name": "Krovla",
+      "wall": "wall rose · the west",
+      "blurb": "Foundries, smoke and the gear factory. Most of the walls' ODM gear is made here.",
+      "centreX": -7921,
+      "centreZ": 0,
+      "film": {
+        "x": -8016.2,
+        "y": 100.0,
+        "z": -137.2,
+        "lookAt": [
+          -7992.0,
+          76.0,
+          -195.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": -7983.5,
+        "y": 71.0,
+        "z": -5.5,
+        "lookAt": [
+          -8014.0,
+          73.0,
+          -6.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "utopia",
+      "name": "Utopia",
+      "wall": "wall rose · the north",
+      "blurb": "Timber comes down the river to sawmills, flumes and carpenters.",
+      "centreX": 0,
+      "centreZ": -7921,
+      "film": {
+        "x": 282.2,
+        "y": 116.0,
+        "z": -7588.4,
+        "lookAt": [
+          340.5,
+          92.0,
+          -7565.5
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": -3.5,
+        "y": 87.0,
+        "z": -7983.5,
+        "lookAt": [
+          -4.0,
+          89.0,
+          -8014.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "shiganshina",
+      "name": "Shiganshina",
+      "wall": "wall maria · the south",
+      "blurb": "The last town before the wilds. Docks, a fish market and the ferry.",
+      "centreX": 0,
+      "centreZ": 17521,
+      "film": {
+        "x": -169.4,
+        "y": 142.0,
+        "z": 17194.9,
+        "lookAt": [
+          -160.0,
+          118.0,
+          17133.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": -9.5,
+        "y": 96.0,
+        "z": 17584.5,
+        "lookAt": [
+          -10.0,
+          98.0,
+          17614.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "hoist",
+      "name": "Hoist",
+      "wall": "wall maria · the east",
+      "blurb": "Hoist breeds the walls' horses. Paddocks, a racetrack and the horse fair.",
+      "centreX": 17521,
+      "centreZ": 0,
+      "film": {
+        "x": 17713.4,
+        "y": 121.0,
+        "z": -201.7,
+        "lookAt": [
+          17772.5,
+          97.0,
+          -222.5
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": 17560.5,
+        "y": 92.0,
+        "z": -11.5,
+        "lookAt": [
+          17590.0,
+          94.0,
+          -12.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "quinta",
+      "name": "Quinta",
+      "wall": "wall maria · the west",
+      "blurb": "Quinta digs. Mine headframes, ore carts and smelting huts.",
+      "centreX": -17521,
+      "centreZ": 0,
+      "film": {
+        "x": -17212.9,
+        "y": 125.0,
+        "z": -142.8,
+        "lookAt": [
+          -17151.5,
+          101.0,
+          -130.5
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": -17583.5,
+        "y": 93.0,
+        "z": -5.5,
+        "lookAt": [
+          -17614.0,
+          95.0,
+          -6.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    {
+      "id": "luculia",
+      "name": "Luculia",
+      "wall": "wall maria · the north",
+      "blurb": "Luculia feeds the walls. Granaries, windmills and the farmers' market.",
+      "centreX": 0,
+      "centreZ": -17521,
+      "film": {
+        "x": -316.9,
+        "y": 189.0,
+        "z": -17281.7,
+        "lookAt": [
+          -377.5,
+          165.0,
+          -17266.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "spawn": {
+        "x": -3.5,
+        "y": 152.0,
+        "z": -17625.5,
+        "lookAt": [
+          -4.0,
+          154.0,
+          -17656.0
+        ],
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    }
+  ]
+}

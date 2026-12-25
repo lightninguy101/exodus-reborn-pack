@@ -1,0 +1,8 @@
+name = "skin-weathering-1.2.1-noconsole-1.21.1"
+filename = "skin-weathering-1.2.1-noconsole-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/bdc6702ff6ce-skin-weathering-1.2.1-noconsole-1.21.1.jar"
+hash-format = "sha1"
+hash = "bdc6702ff6ce7b1ab95a7140a520782e94a2a687"

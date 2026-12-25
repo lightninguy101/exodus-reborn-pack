@@ -1,0 +1,20 @@
+{
+  "players": [
+    "low_taperfade69"
+  ],
+  "classicOdm": [
+    "low_taperfade69"
+  ],
+  "ironGranters": [
+    "somethingreal1"
+  ],
+  "ironPlayers": [],
+  "autoWake": true,
+  "breakingPoint": true,
+  "autoCounter": true,
+  "sixthSense": true,
+  "secondWind": true,
+  "odmSpeed": true,
+  "deadshotSave": true,
+  "slingshot": true
+}

@@ -1,0 +1,8 @@
+name = "TACZ-Refabricated-1.21.1-0.7.0-forge1.1.8-hotfix"
+filename = "TACZ-Refabricated-1.21.1-0.7.0-forge1.1.8-hotfix.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1j76DVHU/versions/sqMweCpe/TACZ-Refabricated-1.21.1-0.7.0-forge1.1.8-hotfix.jar"
+hash-format = "sha512"
+hash = "e0c1195b5f6f081ae31dfb111aba374682fb229bee64ff7f87dcd43305add1767a24d336247216356aa670502c12ec3ea1a4c22a565bacd64b71b6b9f3015754"

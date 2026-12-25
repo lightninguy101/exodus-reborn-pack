@@ -1,0 +1,7 @@
+{
+  "notifyOnDeniedFreeze": false,
+  "skipEmptyPasses": true,
+  "maxDeltaSeconds": 0.1,
+  "freezeAlertThresholdSeconds": 1.0,
+  "logDeniedFreezes": true
+}

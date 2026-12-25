@@ -1,0 +1,8 @@
+name = "marshals-daot-items-1.3.10"
+filename = "marshals-daot-items-1.3.10.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/ee4e4848ea4a-marshals-daot-items-1.3.10.jar"
+hash-format = "sha1"
+hash = "ee4e4848ea4aab0fdfd2e781e246ef2e76b1cc37"

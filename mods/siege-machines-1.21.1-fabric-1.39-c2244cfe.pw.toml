@@ -1,0 +1,8 @@
+name = "siege-machines-1.21.1-fabric-1.39"
+filename = "siege-machines-1.21.1-fabric-1.39.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ctnEXZ5V/versions/jb4IbWLE/siege-machines-1.21.1-fabric-1.39.jar"
+hash-format = "sha512"
+hash = "4f1f189fde24617b54a147173e7b76238b4f3cf3e12c340fcd926a88e7eb9c672fe0436cd0c075249a7eda13048a68f9e82b2094a97a9cf374fb38c38e912f49"

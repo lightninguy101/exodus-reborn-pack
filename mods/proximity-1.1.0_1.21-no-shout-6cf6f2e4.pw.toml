@@ -1,0 +1,8 @@
+name = "proximity-1.1.0+1.21-no-shout"
+filename = "proximity-1.1.0+1.21-no-shout.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/6cf6f2e4daf7-proximity-1.1.0_1.21-no-shout.jar"
+hash-format = "sha1"
+hash = "6cf6f2e4daf7610680fd39850f31e93a7a2a0f1d"

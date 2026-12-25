@@ -1,0 +1,8 @@
+name = "trainer-1.0.0 (2)"
+filename = "trainer-1.0.0 (2).jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/be02ca8633f5-trainer-1.0.0__2_.jar"
+hash-format = "sha1"
+hash = "be02ca8633f55bb3c251446511700d4b7b5d68b2"

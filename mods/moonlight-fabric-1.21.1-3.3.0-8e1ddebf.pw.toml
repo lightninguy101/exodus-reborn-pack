@@ -1,0 +1,8 @@
+name = "moonlight-fabric-1.21.1-3.3.0"
+filename = "moonlight-fabric-1.21.1-3.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/twkfQtEc/versions/BonbMBGR/moonlight-fabric-1.21.1-3.3.0.jar"
+hash-format = "sha512"
+hash = "66899c845713112a6c8a5861a7653370d58c2ccd31ab2223a7019a2c65a5816dfedea4a051e10ab80347ce176e02570d393a42e46ea6ec7ad08725ca7f8c5e90"

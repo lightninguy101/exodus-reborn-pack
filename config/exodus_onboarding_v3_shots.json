@@ -1,0 +1,1690 @@
+{
+ "_read_me": [
+  "Onboarding v3 shot list (lore 9.0.4-onb). Live camera, no video. Edit, then /onboarding v3 reload.",
+  "intro: loops until the player holds Space. districts: the 4 pans per district, then the spawn.",
+  "Each shot: from, to (camera, x y z), look (the point it aims at), seconds, time (client sky time, -1 = real).",
+  "line1/line2: the two caption lines at the bottom. spawn: x y z yaw, feet on the ground, facing the outer gate.",
+  "Rules: look under 240 blocks from the camera, glide 1.5 to 18 blocks a second (capture_pans.py check).",
+  "placeholder true = not marked on the new map yet (20 Oct). The districts agent replaces these."
+ ],
+ "intro": [
+  {
+   "id": "island",
+   "line1": "",
+   "line2": "",
+   "from": [
+    0,
+    200,
+    2300
+   ],
+   "to": [
+    0,
+    190,
+    2200
+   ],
+   "look": [
+    0,
+    80,
+    2100
+   ],
+   "seconds": 9,
+   "time": 12300,
+   "placeholder": true
+  },
+  {
+   "id": "stohess_gate",
+   "line1": "Wall Sina",
+   "line2": "Stohess, east",
+   "seconds": 7.0,
+   "time": 12300,
+   "placeholder": true,
+   "from": [
+    2391,
+    130,
+    -50
+   ],
+   "to": [
+    2336,
+    118,
+    -10
+   ],
+   "look": [
+    2191,
+    72,
+    0
+   ]
+  },
+  {
+   "id": "stohess_roofs",
+   "line1": "Stohess",
+   "line2": "Wall Sina, east",
+   "seconds": 6.0,
+   "time": 6000,
+   "placeholder": true,
+   "from": [
+    2151,
+    102,
+    34
+   ],
+   "to": [
+    2081,
+    97,
+    14
+   ],
+   "look": [
+    1981,
+    76,
+    0
+   ]
+  },
+  {
+   "id": "snow_peak",
+   "line1": "The north",
+   "line2": "snow above Wall Rose",
+   "from": [
+    3530,
+    320,
+    -4180
+   ],
+   "to": [
+    3590,
+    312,
+    -4240
+   ],
+   "look": [
+    3678,
+    290,
+    -4332
+   ],
+   "seconds": 8,
+   "time": 6000,
+   "placeholder": true
+  },
+  {
+   "id": "trost_gate",
+   "line1": "Trost",
+   "line2": "Wall Rose, south",
+   "seconds": 7.0,
+   "time": 12300,
+   "placeholder": true,
+   "from": [
+    50,
+    133,
+    8357
+   ],
+   "to": [
+    10,
+    121,
+    8302
+   ],
+   "look": [
+    0,
+    75,
+    8157
+   ]
+  },
+  {
+   "id": "trost_water",
+   "line1": "The canal",
+   "line2": "Trost",
+   "seconds": 7.0,
+   "time": 12300,
+   "placeholder": true,
+   "from": [
+    -60,
+    78,
+    7767
+   ],
+   "to": [
+    -70,
+    109,
+    7737
+   ],
+   "look": [
+    -10,
+    81,
+    7847
+   ]
+  },
+  {
+   "id": "forest",
+   "line1": "The forest",
+   "line2": "outside Wall Rose",
+   "from": [
+    400,
+    112,
+    9050
+   ],
+   "to": [
+    440,
+    108,
+    9130
+   ],
+   "look": [
+    470,
+    100,
+    9230
+   ],
+   "seconds": 7,
+   "time": 6000,
+   "placeholder": true
+  },
+  {
+   "id": "rose_walk",
+   "line1": "Wall Rose",
+   "line2": "",
+   "from": [
+    5860,
+    128,
+    5900
+   ],
+   "to": [
+    5900,
+    128,
+    5860
+   ],
+   "look": [
+    5740,
+    80,
+    5740
+   ],
+   "seconds": 7,
+   "time": 12300,
+   "placeholder": true
+  },
+  {
+   "id": "karanes_roofs",
+   "line1": "Karanes",
+   "line2": "Wall Rose, east",
+   "seconds": 6.0,
+   "time": 6000,
+   "placeholder": true,
+   "from": [
+    8151,
+    100,
+    34
+   ],
+   "to": [
+    8081,
+    95,
+    14
+   ],
+   "look": [
+    7981,
+    74,
+    0
+   ]
+  },
+  {
+   "id": "hoist_roofs",
+   "line1": "The river",
+   "line2": "between the walls",
+   "seconds": 6.0,
+   "time": 12300,
+   "placeholder": true,
+   "from": [
+    17751,
+    121,
+    34
+   ],
+   "to": [
+    17681,
+    116,
+    14
+   ],
+   "look": [
+    17581,
+    95,
+    0
+   ]
+  },
+  {
+   "id": "shiganshina_gate",
+   "line1": "Shiganshina",
+   "line2": "Wall Maria, south",
+   "seconds": 7.0,
+   "time": 12300,
+   "placeholder": true,
+   "from": [
+    50,
+    153,
+    17991
+   ],
+   "to": [
+    10,
+    141,
+    17936
+   ],
+   "look": [
+    0,
+    95,
+    17791
+   ]
+  },
+  {
+   "id": "shiganshina_roofs",
+   "line1": "Wall Maria",
+   "line2": "the south fields",
+   "seconds": 6.0,
+   "time": 12300,
+   "placeholder": true,
+   "from": [
+    -34,
+    125,
+    17751
+   ],
+   "to": [
+    -14,
+    120,
+    17681
+   ],
+   "look": [
+    0,
+    99,
+    17581
+   ]
+  },
+  {
+   "id": "quinta_roofs",
+   "line1": "Quinta",
+   "line2": "Wall Maria, west",
+   "seconds": 6.0,
+   "time": 12300,
+   "placeholder": true,
+   "from": [
+    -17751,
+    122,
+    -34
+   ],
+   "to": [
+    -17681,
+    117,
+    -14
+   ],
+   "look": [
+    -17581,
+    96,
+    0
+   ]
+  },
+  {
+   "id": "luculia_roofs",
+   "line1": "Luculia",
+   "line2": "Wall Maria, north",
+   "seconds": 6.0,
+   "time": 6000,
+   "placeholder": true,
+   "from": [
+    34,
+    189,
+    -17751
+   ],
+   "to": [
+    14,
+    184,
+    -17681
+   ],
+   "look": [
+    0,
+    163,
+    -17581
+   ]
+  },
+  {
+   "id": "orvud_water",
+   "line1": "Orvud",
+   "line2": "Wall Sina, north",
+   "seconds": 7.0,
+   "time": 12300,
+   "placeholder": true,
+   "from": [
+    60,
+    71,
+    -1801
+   ],
+   "to": [
+    70,
+    102,
+    -1771
+   ],
+   "look": [
+    10,
+    74,
+    -1881
+   ]
+  },
+  {
+   "id": "ehrmich_gate",
+   "line1": "Wall Sina",
+   "line2": "",
+   "seconds": 7.0,
+   "time": 12300,
+   "placeholder": true,
+   "from": [
+    10,
+    120,
+    2336
+   ],
+   "to": [
+    50,
+    132,
+    2391
+   ],
+   "look": [
+    0,
+    74,
+    2191
+   ]
+  }
+ ],
+ "districts": [
+  {
+   "id": "trost",
+   "name": "Trost",
+   "wall": "Wall Rose",
+   "side": "south",
+   "emblem": "rose",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      50,
+      133,
+      8357
+     ],
+     "to": [
+      10,
+      121,
+      8302
+     ],
+     "look": [
+      0,
+      75,
+      8157
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -34,
+      105,
+      8117
+     ],
+     "to": [
+      -14,
+      100,
+      8047
+     ],
+     "look": [
+      0,
+      79,
+      7947
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      36,
+      77.6,
+      7921
+     ],
+     "to": [
+      18,
+      77.2,
+      7899
+     ],
+     "look": [
+      0,
+      78,
+      7887
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -60,
+      78,
+      7767
+     ],
+     "to": [
+      -70,
+      109,
+      7737
+     ],
+     "look": [
+      -10,
+      81,
+      7847
+     ]
+    }
+   ],
+   "spawn": [
+    -56.5,
+    76,
+    7910.5,
+    0.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "karanes",
+   "name": "Karanes",
+   "wall": "Wall Rose",
+   "side": "east",
+   "emblem": "rose",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      8391,
+      128,
+      -50
+     ],
+     "to": [
+      8336,
+      116,
+      -10
+     ],
+     "look": [
+      8191,
+      70,
+      0
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      8151,
+      100,
+      34
+     ],
+     "to": [
+      8081,
+      95,
+      14
+     ],
+     "look": [
+      7981,
+      74,
+      0
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      7955,
+      72.6,
+      -36
+     ],
+     "to": [
+      7933,
+      72.2,
+      -18
+     ],
+     "look": [
+      7921,
+      73,
+      0
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      7801,
+      73,
+      60
+     ],
+     "to": [
+      7771,
+      104,
+      70
+     ],
+     "look": [
+      7881,
+      76,
+      10
+     ]
+    }
+   ],
+   "spawn": [
+    7960.5,
+    71,
+    -1.5,
+    -90.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "utopia",
+   "name": "Utopia",
+   "wall": "Wall Rose",
+   "side": "north",
+   "emblem": "rose",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -50,
+      144,
+      -8391
+     ],
+     "to": [
+      -10,
+      132,
+      -8336
+     ],
+     "look": [
+      0,
+      86,
+      -8191
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      34,
+      116,
+      -8151
+     ],
+     "to": [
+      14,
+      111,
+      -8081
+     ],
+     "look": [
+      0,
+      90,
+      -7981
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      -36,
+      88.6,
+      -7955
+     ],
+     "to": [
+      -18,
+      88.2,
+      -7933
+     ],
+     "look": [
+      0,
+      89,
+      -7921
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      60,
+      89,
+      -7801
+     ],
+     "to": [
+      70,
+      120,
+      -7771
+     ],
+     "look": [
+      10,
+      92,
+      -7881
+     ]
+    }
+   ],
+   "spawn": [
+    -3.5,
+    87,
+    -7983.5,
+    180.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "krovla",
+   "name": "Krovla",
+   "wall": "Wall Rose",
+   "side": "west",
+   "emblem": "rose",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -8391,
+      128,
+      50
+     ],
+     "to": [
+      -8336,
+      116,
+      10
+     ],
+     "look": [
+      -8191,
+      70,
+      0
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -8151,
+      100,
+      -34
+     ],
+     "to": [
+      -8081,
+      95,
+      -14
+     ],
+     "look": [
+      -7981,
+      74,
+      0
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      -7955,
+      72.6,
+      36
+     ],
+     "to": [
+      -7933,
+      72.2,
+      18
+     ],
+     "look": [
+      -7921,
+      73,
+      0
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -7801,
+      73,
+      -60
+     ],
+     "to": [
+      -7771,
+      104,
+      -70
+     ],
+     "look": [
+      -7881,
+      76,
+      -10
+     ]
+    }
+   ],
+   "spawn": [
+    -7983.5,
+    71,
+    -5.5,
+    90.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "shiganshina",
+   "name": "Shiganshina",
+   "wall": "Wall Maria",
+   "side": "south",
+   "emblem": "maria",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      50,
+      153,
+      17991
+     ],
+     "to": [
+      10,
+      141,
+      17936
+     ],
+     "look": [
+      0,
+      95,
+      17791
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -34,
+      125,
+      17751
+     ],
+     "to": [
+      -14,
+      120,
+      17681
+     ],
+     "look": [
+      0,
+      99,
+      17581
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      36,
+      97.6,
+      17555
+     ],
+     "to": [
+      18,
+      97.2,
+      17533
+     ],
+     "look": [
+      0,
+      98,
+      17521
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -60,
+      98,
+      17401
+     ],
+     "to": [
+      -70,
+      129,
+      17371
+     ],
+     "look": [
+      -10,
+      101,
+      17481
+     ]
+    }
+   ],
+   "spawn": [
+    -9.5,
+    96,
+    17584.5,
+    0.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "hoist",
+   "name": "Hoist",
+   "wall": "Wall Maria",
+   "side": "east",
+   "emblem": "maria",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      17991,
+      149,
+      -50
+     ],
+     "to": [
+      17936,
+      137,
+      -10
+     ],
+     "look": [
+      17791,
+      91,
+      0
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      17751,
+      121,
+      34
+     ],
+     "to": [
+      17681,
+      116,
+      14
+     ],
+     "look": [
+      17581,
+      95,
+      0
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      17555,
+      93.6,
+      -36
+     ],
+     "to": [
+      17533,
+      93.2,
+      -18
+     ],
+     "look": [
+      17521,
+      94,
+      0
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      17401,
+      94,
+      60
+     ],
+     "to": [
+      17371,
+      125,
+      70
+     ],
+     "look": [
+      17481,
+      97,
+      10
+     ]
+    }
+   ],
+   "spawn": [
+    17560.5,
+    92,
+    -11.5,
+    -90.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "luculia",
+   "name": "Luculia",
+   "wall": "Wall Maria",
+   "side": "north",
+   "emblem": "maria",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -50,
+      217,
+      -17991
+     ],
+     "to": [
+      -10,
+      205,
+      -17936
+     ],
+     "look": [
+      0,
+      159,
+      -17791
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      34,
+      189,
+      -17751
+     ],
+     "to": [
+      14,
+      184,
+      -17681
+     ],
+     "look": [
+      0,
+      163,
+      -17581
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      -36,
+      161.6,
+      -17555
+     ],
+     "to": [
+      -18,
+      161.2,
+      -17533
+     ],
+     "look": [
+      0,
+      162,
+      -17521
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      60,
+      162,
+      -17401
+     ],
+     "to": [
+      70,
+      193,
+      -17371
+     ],
+     "look": [
+      10,
+      165,
+      -17481
+     ]
+    }
+   ],
+   "spawn": [
+    -3.5,
+    152,
+    -17625.5,
+    180.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "quinta",
+   "name": "Quinta",
+   "wall": "Wall Maria",
+   "side": "west",
+   "emblem": "maria",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -17991,
+      150,
+      50
+     ],
+     "to": [
+      -17936,
+      138,
+      10
+     ],
+     "look": [
+      -17791,
+      92,
+      0
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -17751,
+      122,
+      -34
+     ],
+     "to": [
+      -17681,
+      117,
+      -14
+     ],
+     "look": [
+      -17581,
+      96,
+      0
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      -17555,
+      94.6,
+      36
+     ],
+     "to": [
+      -17533,
+      94.2,
+      18
+     ],
+     "look": [
+      -17521,
+      95,
+      0
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -17401,
+      95,
+      -60
+     ],
+     "to": [
+      -17371,
+      126,
+      -70
+     ],
+     "look": [
+      -17481,
+      98,
+      -10
+     ]
+    }
+   ],
+   "spawn": [
+    -17583.5,
+    93,
+    -5.5,
+    90.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "stohess",
+   "name": "Stohess",
+   "wall": "Wall Sina",
+   "side": "east",
+   "emblem": "sina",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      2391,
+      130,
+      -50
+     ],
+     "to": [
+      2336,
+      118,
+      -10
+     ],
+     "look": [
+      2191,
+      72,
+      0
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      2151,
+      102,
+      34
+     ],
+     "to": [
+      2081,
+      97,
+      14
+     ],
+     "look": [
+      1981,
+      76,
+      0
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      1955,
+      74.6,
+      -36
+     ],
+     "to": [
+      1933,
+      74.2,
+      -18
+     ],
+     "look": [
+      1921,
+      75,
+      0
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      1801,
+      75,
+      60
+     ],
+     "to": [
+      1771,
+      106,
+      70
+     ],
+     "look": [
+      1881,
+      78,
+      10
+     ]
+    }
+   ],
+   "spawn": [
+    1960.5,
+    73,
+    -11.5,
+    -90.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "ehrmich",
+   "name": "Ehrmich",
+   "wall": "Wall Sina",
+   "side": "south",
+   "emblem": "sina",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      50,
+      132,
+      2391
+     ],
+     "to": [
+      10,
+      120,
+      2336
+     ],
+     "look": [
+      0,
+      74,
+      2191
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -34,
+      104,
+      2151
+     ],
+     "to": [
+      -14,
+      99,
+      2081
+     ],
+     "look": [
+      0,
+      78,
+      1981
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      36,
+      76.6,
+      1955
+     ],
+     "to": [
+      18,
+      76.2,
+      1933
+     ],
+     "look": [
+      0,
+      77,
+      1921
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -60,
+      77,
+      1801
+     ],
+     "to": [
+      -70,
+      108,
+      1771
+     ],
+     "look": [
+      -10,
+      80,
+      1881
+     ]
+    }
+   ],
+   "spawn": [
+    -11.5,
+    75,
+    1960.5,
+    0.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "orvud",
+   "name": "Orvud",
+   "wall": "Wall Sina",
+   "side": "north",
+   "emblem": "sina",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -50,
+      126,
+      -2391
+     ],
+     "to": [
+      -10,
+      114,
+      -2336
+     ],
+     "look": [
+      0,
+      68,
+      -2191
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      34,
+      98,
+      -2151
+     ],
+     "to": [
+      14,
+      93,
+      -2081
+     ],
+     "look": [
+      0,
+      72,
+      -1981
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      -36,
+      70.6,
+      -1955
+     ],
+     "to": [
+      -18,
+      70.2,
+      -1933
+     ],
+     "look": [
+      0,
+      71,
+      -1921
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      60,
+      71,
+      -1801
+     ],
+     "to": [
+      70,
+      102,
+      -1771
+     ],
+     "look": [
+      10,
+      74,
+      -1881
+     ]
+    }
+   ],
+   "spawn": [
+    -11.5,
+    69,
+    -1981.5,
+    180.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  },
+  {
+   "id": "yarckel",
+   "name": "Yarckel",
+   "wall": "Wall Sina",
+   "side": "west",
+   "emblem": "sina",
+   "shots": [
+    {
+     "id": "gate",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -2391,
+      134,
+      50
+     ],
+     "to": [
+      -2336,
+      122,
+      10
+     ],
+     "look": [
+      -2191,
+      76,
+      0
+     ]
+    },
+    {
+     "id": "roofs",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -2151,
+      106,
+      -34
+     ],
+     "to": [
+      -2081,
+      101,
+      -14
+     ],
+     "look": [
+      -1981,
+      80,
+      0
+     ]
+    },
+    {
+     "id": "street",
+     "line1": "",
+     "line2": "",
+     "seconds": 6.0,
+     "time": 6000,
+     "placeholder": true,
+     "from": [
+      -1955,
+      78.6,
+      36
+     ],
+     "to": [
+      -1933,
+      78.2,
+      18
+     ],
+     "look": [
+      -1921,
+      79,
+      0
+     ]
+    },
+    {
+     "id": "water",
+     "line1": "",
+     "line2": "",
+     "seconds": 7.0,
+     "time": 12300,
+     "placeholder": true,
+     "from": [
+      -1801,
+      79,
+      -60
+     ],
+     "to": [
+      -1771,
+      110,
+      -70
+     ],
+     "look": [
+      -1881,
+      82,
+      -10
+     ]
+    }
+   ],
+   "spawn": [
+    -1983.5,
+    77,
+    -3.5,
+    90.0
+   ],
+   "arrivalSeconds": 6.5,
+   "placeholder": true
+  }
+ ]
+}

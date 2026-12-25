@@ -1,0 +1,8 @@
+name = "stronger-shifters-1.3.0-exo2"
+filename = "stronger-shifters-1.3.0-exo2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/86054450fb07-stronger-shifters-1.3.0-exo2.jar"
+hash-format = "sha1"
+hash = "86054450fb070e9a3e3d375e2ee7eca284e5fb36"

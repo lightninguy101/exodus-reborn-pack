@@ -1,0 +1,8 @@
+name = "exodusforms-1.49.14"
+filename = "exodusforms-1.49.14.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/91a506eecdbf-exodusforms-1.49.14.jar"
+hash-format = "sha1"
+hash = "91a506eecdbf39407f2426be4a91ddc4583d4732"

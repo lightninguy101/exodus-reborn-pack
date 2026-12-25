@@ -1,0 +1,8 @@
+name = "icys-better-horses-2.1.8-fab-1.21.1-exodus3"
+filename = "icys-better-horses-2.1.8-fab-1.21.1-exodus3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/be2f60ec43de-icys-better-horses-2.1.8-fab-1.21.1-exodus3.jar"
+hash-format = "sha1"
+hash = "be2f60ec43de2f07ff48d1ceb9ec5773aa1f9f35"

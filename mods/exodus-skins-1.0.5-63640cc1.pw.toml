@@ -1,0 +1,8 @@
+name = "exodus-skins-1.0.5"
+filename = "exodus-skins-1.0.5.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/63640cc1c956-exodus-skins-1.0.5.jar"
+hash-format = "sha1"
+hash = "63640cc1c9567315b9dc63e681a1e648373bfc7c"

@@ -1,0 +1,100 @@
+{
+  "note": "Titles bottom rung first (12). manage_from \u003d the rung (0 to 11) that manages the branch. powers: arrest, records. Restart to apply.",
+  "branches": {
+    "stationary_guard": {
+      "manage_from": 7,
+      "powers": [
+        "arrest"
+      ]
+    },
+    "scouting_legion": {
+      "manage_from": 7,
+      "powers": []
+    },
+    "military_police": {
+      "manage_from": 7,
+      "powers": [
+        "arrest",
+        "records"
+      ]
+    },
+    "training_corps": {
+      "manage_from": 7,
+      "powers": []
+    },
+    "government": {
+      "titles": [
+        "Clerk",
+        "Copyist",
+        "Senior Clerk",
+        "Registrar",
+        "Assessor",
+        "Notary",
+        "Magistrate",
+        "Undersecretary",
+        "Secretary",
+        "Minister",
+        "Deputy Premier",
+        "Premier"
+      ],
+      "manage_from": 7,
+      "powers": []
+    },
+    "royal": {
+      "titles": [
+        "Page",
+        "Footman",
+        "Attendant",
+        "Courtier",
+        "Steward",
+        "Herald",
+        "Chamberlain",
+        "Royal Secretary",
+        "Royal Advisor",
+        "Lord Chamberlain",
+        "Royal Councillor",
+        "Sovereign"
+      ],
+      "manage_from": 7,
+      "powers": []
+    },
+    "royal_guard": {
+      "titles": [
+        "Guard Recruit",
+        "Guardsman",
+        "Senior Guardsman",
+        "Guard Lance Corporal",
+        "Guard Corporal",
+        "Guard Sergeant",
+        "Guard Sergeant Major",
+        "Guard Lieutenant",
+        "Guard Captain",
+        "Guard Major",
+        "Deputy Commander of the Guard",
+        "Commander of the Royal Guard"
+      ],
+      "manage_from": 7,
+      "powers": [
+        "arrest"
+      ]
+    },
+    "church": {
+      "titles": [
+        "Novice",
+        "Acolyte",
+        "Devotee",
+        "Lay Preacher",
+        "Deacon",
+        "Pastor",
+        "Priest",
+        "Senior Priest",
+        "Elder",
+        "Archpriest",
+        "Bishop",
+        "High Priest"
+      ],
+      "manage_from": 7,
+      "powers": []
+    }
+  }
+}

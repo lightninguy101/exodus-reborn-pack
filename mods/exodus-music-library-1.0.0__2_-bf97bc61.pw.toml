@@ -1,0 +1,8 @@
+name = "exodus-music-library-1.0.0 (2)"
+filename = "exodus-music-library-1.0.0 (2).jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/bf97bc618c56-exodus-music-library-1.0.0__2_.jar"
+hash-format = "sha1"
+hash = "bf97bc618c564e4663a862bcf0efe0f63301b256"

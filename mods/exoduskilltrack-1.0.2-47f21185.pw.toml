@@ -1,0 +1,8 @@
+name = "exoduskilltrack-1.0.2"
+filename = "exoduskilltrack-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/47f21185b15d-exoduskilltrack-1.0.2.jar"
+hash-format = "sha1"
+hash = "47f21185b15d1654c6dac9af37aedfddaa66db7a"

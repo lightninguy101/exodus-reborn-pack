@@ -1,0 +1,14 @@
+{
+  "trespass": true,
+  "members": [],
+  "guests": [],
+  "jailMinutes": 10,
+  "takeGear": false,
+  "guardCount": 7,
+  "respond": 3,
+  "guardDownSeconds": 90,
+  "fightUnarmed": false,
+  "bribes": true,
+  "bribeMin": 20,
+  "aiTalk": true
+}

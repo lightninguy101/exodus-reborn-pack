@@ -1,0 +1,61 @@
+{
+  "enabled": false,
+  "brain": "claude",
+  "bulkBrain": "same",
+  "defaultModel": "claude-haiku-5-5",
+  "storyModel": "claude-sonnet-5-5",
+  "modelFor": {
+    "trost_retired_gunner": "claude-sonnet-5-5",
+    "karanes_old_scout": "claude-sonnet-5-5",
+    "krovla_smith_s_widow": "claude-sonnet-5-5",
+    "utopia_chapel_keeper": "claude-sonnet-5-5",
+    "stohess_old_cordon_watcher": "claude-sonnet-5-5",
+    "ehrmich_old_deaconess": "claude-sonnet-5-5",
+    "orvud_chapel_keeper": "claude-sonnet-5-5",
+    "yarckel_accountant": "claude-sonnet-5-5",
+    "shiganshin_bell_keeper": "claude-sonnet-5-5",
+    "hoist_stud_groom": "claude-sonnet-5-5",
+    "quinta_union_widow": "claude-sonnet-5-5",
+    "luculia_old_farmer": "claude-sonnet-5-5"
+  },
+  "maxTokensChat": 100,
+  "maxTokensStory": 140,
+  "maxTokensPlan": 220,
+  "effort": "low",
+  "router": true,
+  "monthlyCapUsd": 100.0,
+  "hardStopShare": 1.0,
+  "bulkShareOfCap": 0.25,
+  "perPlayerDayUsd": 0.0,
+  "prices": {
+    "claude-haiku-5-5": [
+      0.1,
+      0.5,
+      0.01,
+      0.125
+    ],
+    "claude-sonnet-5-5": [
+      2.0,
+      10.0,
+      0.2,
+      2.5
+    ]
+  },
+  "batchDiscount": 0.5,
+  "playerMinGapMs": 4000,
+  "playerPerHour": 60,
+  "npcPerMinute": 6,
+  "memoryChars": 600,
+  "knowledgeBullets": 5,
+  "turnsKept": 4,
+  "answerCacheMinutes": 60,
+  "plannerNpcsPerDay": 120,
+  "chatterExchangesPerDay": 30,
+  "lifeEventsPerDay": 2,
+  "lifeEventsPerDistrictWeek": 1,
+  "companionsPerPlayer": 1,
+  "friendTrust": 70,
+  "localUrl": "http://127.0.0.1:8080/v1/chat/completions",
+  "localModel": "qwen2.5-7b-instruct",
+  "localTimeoutMs": 20000
+}

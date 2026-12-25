@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "staffExempt": true,
+  "freeCanisters": 1,
+  "freeBlades": 8,
+  "freeParts": 4,
+  "freeBlockStacks": 12,
+  "canister": 3.0,
+  "blade": 0.6,
+  "odmUnit": 12.0,
+  "harness": 4.0,
+  "part": 1.5,
+  "blockStack": 0.5,
+  "gasPack": 14.0,
+  "freeLoad": 10.0,
+  "speedPerPoint": 0.007,
+  "speedMax": 0.15,
+  "gasPerPoint": 0.015,
+  "gasMax": 0.3,
+  "noSprintAt": 25.0
+}

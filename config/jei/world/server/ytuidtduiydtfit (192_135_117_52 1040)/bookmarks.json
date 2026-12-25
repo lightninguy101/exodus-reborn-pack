@@ -1,0 +1,4 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"tacz:ammo_box","components":"{\"minecraft:custom_data\":{AllTypeCreative:1b,AmmoCount:2147483646,exodus_spawn:{at:1791567511973L,by:\"outla_ww\",by_id:\"fde5f30b-0073-46a6-b4d8-0c7290811f98\",creative:1b}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,8 @@
+name = "wooltostring-v1.0.1-fabric-1.21"
+filename = "wooltostring-v1.0.1-fabric-1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/m7fbbMbo/versions/zYRjxpJ9/wooltostring-v1.0.1-fabric-1.21.jar"
+hash-format = "sha512"
+hash = "50abc435aa8cb530469535bc0369c3cfd4f14221d4dc079189bee326beb31c8651e54d18918cc8f018e4a656c26205fc4f815c9900faea3629da94983c7ce603"

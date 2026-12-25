@@ -1,0 +1,8 @@
+name = "tps-hud-1.7.3+1.21"
+filename = "tps-hud-1.7.3+1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2UeET9aA/versions/lWSgEm7w/tps-hud-1.7.3%2B1.21.jar"
+hash-format = "sha512"
+hash = "31a68a7fef0571ed03165d115401b09fa3c43d70296d4bfbefe0ce344165a2624e95561c7627c74141dc11624a87742779e1e44bd1b6bd0c740c3561f6b73630"

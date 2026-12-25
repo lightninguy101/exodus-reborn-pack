@@ -1,0 +1,8 @@
+name = "all-animals-drop-items-1.0.0"
+filename = "all-animals-drop-items-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ALiFNOxF/versions/NMA3pNkw/all-animals-drop-items-1.0.0.jar"
+hash-format = "sha512"
+hash = "cb9c526bc0fd252941e6fce7dd1107021a239becbf951fcd7d748ffed7a99e34a90538049bdbd40ccc0fa7cb45f57eaf4296b96bb4d521ea6e11318dcc5df2c6"

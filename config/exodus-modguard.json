@@ -1,0 +1,28 @@
+{
+  "mode": "kick",
+  "allow": [],
+  "block": [
+    "neat",
+    "torohealth",
+    "healthindicators",
+    "health_indicators",
+    "healthindicatorsmod",
+    "healthbars",
+    "mobhealthbar",
+    "damageindicators",
+    "dmgindicator",
+    "betterhealthbars",
+    "healthbar",
+    "entityhealthbar",
+    "healthtags",
+    "showhealth",
+    "mobhealthdisplay",
+    "health_display",
+    "nameplatehealth",
+    "jade",
+    "wthit",
+    "waila",
+    "hwyla",
+    "theoneprobe"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "fasterReactions": true,
+  "tracking": true,
+  "swat": true,
+  "reachForFlyers": true,
+  "noticeHook": true,
+  "wireYank": true,
+  "acquireIntervalTicks": 5,
+  "trackRange": 40.0,
+  "trackTurnDeg": 3.0,
+  "swatChancePerSecond": 0.45,
+  "swatCooldownTicks": 80,
+  "swatDamage": 5.0,
+  "swatKnock": 1.1,
+  "reachChancePerSecond": 0.35,
+  "reachCooldownTicks": 100,
+  "noticeChance": 0.8,
+  "noticeCooldownTicks": 40,
+  "yankChancePerSecond": 0.05,
+  "yankCooldownTicks": 200,
+  "yankTug": 0.45
+}

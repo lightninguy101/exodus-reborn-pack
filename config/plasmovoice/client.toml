@@ -1,0 +1,195 @@
+debug = false
+disable_crowdin = false
+check_for_updates = true
+
+[activations.proximity]
+type = "PUSH_TO_TALK"
+toggle = false
+
+[[key_bindings]]
+keys = []
+name = "key.plasmovoice.proximity.ptt"
+any_context = true
+category = "hidden"
+
+[servers.8dc69890-4443-4105-af14-6b364a6cd1d4.distances]
+4aec07ba-d109-3345-9a0a-92022a116cd0 = 8
+
+[voice]
+disabled = false
+microphone_disabled = true
+activation_threshold = -30.0
+input_device = ""
+output_device = ""
+disable_input_device = false
+use_javax_input = false
+microphone_volume = 1.0
+noise_suppression = false
+volume = 1.0
+compressor_limiter = true
+sound_occlusion = false
+directional_sources = false
+hrtf = false
+stereo_capture = false
+show_all_source_lines = false
+
+[voice.volumes.proximity]
+volume = 1.0
+[voice.volumes.source_02dcae38-d9a3-4569-98e2-586f0cd15210]
+volume = 2.0
+[voice.volumes.source_048b9aef-2ce4-4d71-9e4f-f8b1e4ccef59]
+volume = 2.0
+[voice.volumes.source_0a61d335-4007-437a-b6f8-34a889c641a9]
+volume = 2.0
+[voice.volumes.source_0e226e41-8cba-4200-9ae6-152b6c334844]
+volume = 2.0
+[voice.volumes.source_1125bd3a-4138-4c69-8585-690486699b82]
+volume = 2.0
+[voice.volumes.source_1fc5d6ee-afff-4768-af46-5556801bbf9c]
+volume = 2.0
+[voice.volumes.source_2082cdcb-38f8-487b-97f6-22c76c17cb4f]
+volume = 2.0
+[voice.volumes.source_25c8f8f3-679d-40c6-8c15-bc3d2fdb1e6e]
+volume = 2.0
+[voice.volumes.source_2748d69c-d58c-439e-8c00-12048a64d3df]
+volume = 2.0
+[voice.volumes.source_2bd90601-19b0-4025-aece-6ad89fcf4125]
+volume = 2.0
+[voice.volumes.source_2c341390-0b9e-4fa2-8135-9ff91bb09411]
+volume = 2.0
+[voice.volumes.source_2f452c3a-35f2-4afb-9931-1f5178fd8395]
+volume = 2.0
+[voice.volumes.source_30052b93-fe5d-4f3c-a083-6b84d3e73eeb]
+volume = 2.0
+[voice.volumes.source_306e65d8-5f3d-4ab2-b51c-9abcbd037712]
+volume = 2.0
+[voice.volumes.source_3783ee50-0f5a-410c-9b75-bf5837d59f4f]
+volume = 2.0
+[voice.volumes.source_41ccbbd7-ff5c-4117-9080-64a99ad84a87]
+volume = 2.0
+[voice.volumes.source_4320ca90-a061-429c-81fb-80886b5655ca]
+volume = 2.0
+[voice.volumes.source_48752133-02fe-426f-8ffa-d8e69f7e2e52]
+volume = 0.75
+[voice.volumes.source_49853460-9607-4ce5-963c-3cbd97bcb70b]
+volume = 2.0
+[voice.volumes.source_4bb4a226-49d6-441a-a62d-588fdfaf71aa]
+volume = 2.0
+[voice.volumes.source_4cb2271f-c6c2-411d-9d5c-3c054bc87305]
+volume = 2.0
+[voice.volumes.source_4f319b52-529d-4ec0-8179-29a80b16562b]
+volume = 2.0
+[voice.volumes.source_50ef1336-0f1b-4b51-8613-909bab747859]
+volume = 2.0
+[voice.volumes.source_5b665d42-a187-4129-8c81-6d0509ad83d4]
+volume = 2.0
+[voice.volumes.source_5fe3b986-1639-457a-be64-5549810b1590]
+volume = 2.0
+[voice.volumes.source_658f3922-881f-436c-9010-5c679b1324b2]
+volume = 2.0
+[voice.volumes.source_6cd2ef09-c677-492f-b9d8-78f25d509e6d]
+volume = 2.0
+[voice.volumes.source_7013d790-2afb-425c-81f3-e84f893830af]
+volume = 2.0
+[voice.volumes.source_744adddb-808e-4a2b-bc46-0b89e9026cf5]
+volume = 2.0
+[voice.volumes.source_76e36199-7618-4ce1-8db3-19a4445f6da1]
+volume = 2.0
+[voice.volumes.source_78f13851-ab9e-4915-bbae-965f436cd4d3]
+volume = 2.0
+[voice.volumes.source_7a908e55-eb34-4c15-b70d-8159261f51f1]
+volume = 2.0
+[voice.volumes.source_7c975ef0-9998-4721-9d72-bd97c6c1a0af]
+volume = 2.0
+[voice.volumes.source_807a2e3c-cee0-4492-b51f-49aebaaf70cc]
+volume = 2.0
+[voice.volumes.source_81670c4d-4b1e-4e8b-ab13-1c707fd72395]
+volume = 2.0
+[voice.volumes.source_84a91ef4-ef47-4196-9692-9a80331e7dcd]
+volume = 2.0
+[voice.volumes.source_85d59e52-21a0-4842-bc57-56350b96800e]
+volume = 2.0
+[voice.volumes.source_8d109d6c-51c4-4713-8243-767ad73a5d36]
+volume = 2.0
+[voice.volumes.source_9593ece0-24dd-4b4c-be19-8abaab369aab]
+volume = 2.0
+[voice.volumes.source_9ae33c2f-5d22-4b3c-ab98-d43085503a1e]
+volume = 2.0
+[voice.volumes.source_9c55cb7f-04bd-463c-bd54-25ae0b1fe32e]
+volume = 2.0
+[voice.volumes.source_a1b6128a-17a5-478c-8abe-171de4256bcd]
+volume = 2.0
+[voice.volumes.source_a5ff4ac2-f601-48be-9900-a0bb325f8c23]
+volume = 2.0
+[voice.volumes.source_a918dda5-c178-4b16-ba50-cdfe68b56791]
+volume = 2.0
+[voice.volumes.source_aacff59e-063a-41e7-9b99-77c71508612e]
+volume = 2.0
+[voice.volumes.source_aefadb21-01de-4249-ad80-b109de44369e]
+volume = 2.0
+[voice.volumes.source_b48f586e-ac34-4bf4-8910-2669fd463b31]
+volume = 2.0
+[voice.volumes.source_b6855b12-7eec-43e5-be0c-ede79070d206]
+volume = 2.0
+[voice.volumes.source_b92252e2-3164-4103-a074-2dd8fbaae303]
+volume = 2.0
+[voice.volumes.source_bd23ef5c-b290-4a90-8635-dd2bb2666aaf]
+volume = 2.0
+[voice.volumes.source_c25bfc6a-ae8c-4aca-8ce0-c20dcf7fd647]
+volume = 2.0
+[voice.volumes.source_c2ab8595-45c0-4696-907d-0d902dd960d8]
+volume = 2.0
+[voice.volumes.source_c5889f3a-f43f-4094-8d10-bd80e0a77f87]
+volume = 2.0
+[voice.volumes.source_cddf0d8f-2d12-40b6-9183-9a60de5cc131]
+volume = 2.0
+[voice.volumes.source_d890b5d4-2cfe-4889-b926-c1603afc19e3]
+volume = 2.0
+[voice.volumes.source_dc544a34-7da9-425a-a500-c7b77d851235]
+volume = 2.0
+[voice.volumes.source_e023243a-9bb7-4630-8674-373c7cc185f4]
+volume = 2.0
+[voice.volumes.source_e9d59391-2f0a-491f-a502-398a9d50c276]
+volume = 2.0
+[voice.volumes.source_eab5a510-f4d0-4943-b41f-443954cc1409]
+volume = 2.0
+[voice.volumes.source_ec661317-a2ca-4d4e-8cbd-a176257dcc95]
+volume = 2.0
+[voice.volumes.source_eeb2a64f-ab3e-4be3-a4bf-9555287e6aa9]
+volume = 2.0
+[voice.volumes.source_eee5b028-7c7d-40a0-be8c-6c0b6286d7a3]
+volume = 2.0
+[voice.volumes.source_f2399990-fc2c-40ab-9c33-e09186d3f749]
+volume = 2.0
+[voice.volumes.source_fa12283d-f561-46fa-a254-ee554633e88d]
+volume = 2.0
+[voice.volumes.source_fbefd6a2-5a19-4ff2-8dee-889682df2db7]
+volume = 2.0
+
+[advanced]
+visualize_voice_distance = true
+visualize_voice_distance_on_join = false
+compressor_threshold = -10
+limiter_threshold = -6
+directional_sources_angle = 145
+stereo_sources_to_mono = false
+panning = true
+source_types_overlap = "MUTE_PROXIMITY"
+camera_sound_listener = true
+exponential_volume_slider = true
+exponential_distance_gain = true
+jitter_packet_delay = 2
+al_playback_buffers = 5
+adaptive_jitter_buffer = false
+
+[overlay]
+show_activation_icon = true
+activation_icon_position = "BOTTOM_CENTER"
+show_source_icons = 0
+show_static_source_icons = true
+overlay_enabled = true
+overlay_position = "TOP_LEFT"
+overlay_style = "NAME_SKIN"
+
+[overlay.source_states]
+proximity = "OFF"

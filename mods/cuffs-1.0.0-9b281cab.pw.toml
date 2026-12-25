@@ -1,0 +1,8 @@
+name = "cuffs-1.0.0"
+filename = "cuffs-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AR69JuKL/versions/sn02wDFD/cuffs-1.0.0.jar"
+hash-format = "sha512"
+hash = "0fb41f5d0b7d46a6c4cea28cecb36f6696068321479838c5d88a5d9c099ef58d9f91a2693c53815f16bfc6a0af2266e1ce19591aca99b40eedd2b8bed12daa2c"

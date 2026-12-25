@@ -1,0 +1,8 @@
+name = "custommusic-1.0.0"
+filename = "custommusic-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/1a63a22896ce-custommusic-1.0.0.jar"
+hash-format = "sha1"
+hash = "1a63a22896ced21a47eade915e6a779a8e0a0edf"

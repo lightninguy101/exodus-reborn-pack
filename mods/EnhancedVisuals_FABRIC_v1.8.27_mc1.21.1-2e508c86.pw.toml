@@ -1,0 +1,8 @@
+name = "EnhancedVisuals_FABRIC_v1.8.27_mc1.21.1"
+filename = "EnhancedVisuals_FABRIC_v1.8.27_mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KjL0jE2w/versions/WnP6ChOA/EnhancedVisuals_FABRIC_v1.8.27_mc1.21.1.jar"
+hash-format = "sha512"
+hash = "b8089652b409a58286725401434d36a59c3f4eea17156ddbb3fb9a7158548c5fe1bf817c0abbb9ee945e4070a3ac2cb3c79561138873f8513fac9871dc13d194"

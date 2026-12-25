@@ -1,0 +1,8 @@
+name = "Essential_1-5-3_fabric_1-21-1"
+filename = "Essential_1-5-3_fabric_1-21-1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/k2ZPuTBm/versions/oGgO8Mlk/Essential_1-5-3_fabric_1-21-1.jar"
+hash-format = "sha512"
+hash = "83fa086c19a1cbff27e360e722c1c905773b96fcdf3a1d23e26e4d54a0c8915f03f5a6d7e08a61987aac0441c2bc82bba6b10cad80206b277b30b07010a327db"

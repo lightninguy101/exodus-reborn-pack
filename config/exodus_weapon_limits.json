@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "staffExempt": true,
+  "pistol": 2,
+  "longGun": 1,
+  "longGunOnHorse": 2,
+  "knife": 2,
+  "sword": 1,
+  "tool": 2,
+  "spear": 1
+}

@@ -1,0 +1,8 @@
+name = "artistry-1.1.1+fabric.1.21.1"
+filename = "artistry-1.1.1+fabric.1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bGZucUcH/versions/NISJ6gu7/artistry-1.1.1%2Bfabric.1.21.1.jar"
+hash-format = "sha512"
+hash = "6e761cc2417248791bb667075a2918661ddd19be17d26435d5987d3e06c2f828cd5ba50b4b78feea73140ad0551b63c2fad0f8b7bcc2cf94137f71e39ba62dfc"

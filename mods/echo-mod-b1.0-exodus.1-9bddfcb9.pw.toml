@@ -1,0 +1,8 @@
+name = "echo-mod-b1.0-exodus.1"
+filename = "echo-mod-b1.0-exodus.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/9bddfcb943f9-echo-mod-b1.0-exodus.1.jar"
+hash-format = "sha1"
+hash = "9bddfcb943f9fbd061288daef334dbe45e663365"

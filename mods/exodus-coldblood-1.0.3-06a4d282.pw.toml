@@ -1,0 +1,8 @@
+name = "exodus-coldblood-1.0.3"
+filename = "exodus-coldblood-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/06a4d28205c9-exodus-coldblood-1.0.3.jar"
+hash-format = "sha1"
+hash = "06a4d28205c9f73ed50bb7932bdbf5aec11ac615"

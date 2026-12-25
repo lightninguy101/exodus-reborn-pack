@@ -1,0 +1,8 @@
+name = "plasmovoice-fabric-1.21.1-2.2.0-beta.2"
+filename = "plasmovoice-fabric-1.21.1-2.2.0-beta.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1bZhdhsH/versions/lUFg3sAp/plasmovoice-fabric-1.21.1-2.2.0-beta.2.jar"
+hash-format = "sha512"
+hash = "fa1c54bd218b8ca3280b7d4195506f8af9cfc2baf80631a23953e07d83f15aab19fbc4b3800293fcf6de4ed6534209b75973d4dfdcf2a63bfdd2c2813186bcf4"

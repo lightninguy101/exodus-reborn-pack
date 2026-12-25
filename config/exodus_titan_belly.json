@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "chancePercent": 15,
+  "seconds": 15,
+  "chamberX": 26000,
+  "chamberY": 236,
+  "chamberZ": 27500
+}

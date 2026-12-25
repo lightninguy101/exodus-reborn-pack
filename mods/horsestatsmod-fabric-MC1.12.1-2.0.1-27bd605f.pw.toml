@@ -1,0 +1,8 @@
+name = "horsestatsmod-fabric-MC1.12.1-2.0.1"
+filename = "horsestatsmod-fabric-MC1.12.1-2.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RnxjxXAI/versions/bh7SkQl4/horsestatsmod-fabric-MC1.12.1-2.0.1.jar"
+hash-format = "sha512"
+hash = "0f1ed4f5cd565042b30b7b0ed9bd8c9cb19be8f38599962291f433c72bd2fddd979ba07b8325e68db918fb9818383fd1bffc19f9e3ba6ebb46a79456c8e7654d"

@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "wounds": true,
+  "woundsCost": true,
+  "neglectSets": true,
+  "conditionCard": true,
+  "surgery": true,
+  "cpr": true,
+  "infection": true,
+  "woundsOnlyDuringPd": true,
+  "bulletLodgeChance": 0.6,
+  "bulletLodgePelletChance": 0.2
+}

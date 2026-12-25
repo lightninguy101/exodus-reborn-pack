@@ -1,0 +1,14 @@
+{
+  "goals": [
+    "GOAAAAAAALLLLLL!",
+    "A WONDERFUL SHOT BY {scorer}!",
+    "A BEAUTIFUL SHOT ASSISTED BY {assister}!",
+    "WHAT A FINISH!",
+    "AN INCREDIBLE GOAL!",
+    "WHAT A STRIKE!"
+  ],
+  "ownGoals": [
+    "OWN GOAL BY {scorer}!",
+    "AN OWN GOAL! THE OPPOSING TEAM SCORES!"
+  ]
+}

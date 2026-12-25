@@ -1,0 +1,8 @@
+name = "charta_casino-fabric-1.21.1-1.0.1"
+filename = "charta_casino-fabric-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UgsqlrYU/versions/Gros8hjP/charta_casino-fabric-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "56cc33ec299d875ef31c63aeafa64bf98565b88a3ebcf0548dd99ca963ef5d5099e30799d1149785c442ddbcb7b1f981e23153d02e836dc3b0512dac5879453d"

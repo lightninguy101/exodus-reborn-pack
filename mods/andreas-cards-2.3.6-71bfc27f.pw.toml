@@ -1,0 +1,8 @@
+name = "andreas-cards-2.3.6"
+filename = "andreas-cards-2.3.6.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/71bfc27ff65b-andreas-cards-2.3.6.jar"
+hash-format = "sha1"
+hash = "71bfc27ff65bf1e7ce0012effd0fa7d3bc643fda"

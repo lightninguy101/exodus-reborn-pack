@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "serverName": "Exodus",
+  "serverAddress": "192.135.117.52:1040",
+  "sceneUrl": "https://exodus-menu.pages.dev/scene.json",
+  "newsUrl": "https://exodus-menu.pages.dev/news.json",
+  "showSingleplayer": false,
+  "excaliburDismissed": false,
+  "excaliburUrl": "https://www.curseforge.com/minecraft/texture-packs/excalibur",
+  "musicVolume": 0.4,
+  "liveScene": true,
+  "liveSceneId": "trost_street"
+}

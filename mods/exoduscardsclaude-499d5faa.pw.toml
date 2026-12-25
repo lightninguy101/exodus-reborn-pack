@@ -1,0 +1,8 @@
+name = "exoduscardsclaude"
+filename = "exoduscardsclaude.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/499d5faae513-exoduscardsclaude.jar"
+hash-format = "sha1"
+hash = "499d5faae5135204274b8964647c7f3e172ea49e"

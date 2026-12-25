@@ -1,0 +1,21 @@
+{
+  "configVersion": 2,
+  "goalAnnouncementRadius": 70.0,
+  "headerRadius": 0.65,
+  "headerSpeed": 1.1,
+  "jumpCost": 12.0,
+  "dashCost": 18.0,
+  "sprintCostPerTick": 0.125,
+  "regenerationPerTick": 0.5,
+  "keeperRangeBonus": 0.5,
+  "dashDistance": 2.4,
+  "dashDurationTicks": 10,
+  "regenerationDelayTicks": 20,
+  "jumpCooldownTicks": 10,
+  "dashCooldownTicks": 20,
+  "doubleTapTicks": 7,
+  "finesseMinDegrees": 10.0,
+  "finesseMaxDegrees": 45.0,
+  "finesseHoldTicks": 30,
+  "curveFlightTicks": 30
+}

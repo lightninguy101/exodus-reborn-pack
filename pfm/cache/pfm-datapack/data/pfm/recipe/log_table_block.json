@@ -1,0 +1,47 @@
+{
+  "result": {
+    "outputClass": "LogTableBlock",
+    "count": 4
+  },
+  "supportedVariants": [
+    "minecraft:oak",
+    "minecraft:bamboo",
+    "minecraft:spruce",
+    "minecraft:birch",
+    "minecraft:jungle",
+    "minecraft:acacia",
+    "minecraft:cherry",
+    "minecraft:dark_oak",
+    "minecraft:mangrove",
+    "minecraft:crimson",
+    "minecraft:warped",
+    "vinery:dark_cherry",
+    "minecraft:stone",
+    "minecraft:calcite",
+    "minecraft:light_wood",
+    "minecraft:dark_wood",
+    "minecraft:pink_wood",
+    "minecraft:quartz",
+    "minecraft:netherite",
+    "minecraft:granite",
+    "minecraft:diorite",
+    "minecraft:andesite",
+    "minecraft:basalt",
+    "minecraft:blackstone",
+    "minecraft:tuff",
+    "minecraft:deepslate",
+    "stoneworks:calcite",
+    "stoneworks:netherrack",
+    "stoneworks:end_stone",
+    "stoneworks:purpur",
+    "stoneworks:prismarine",
+    "stoneworks:dark_prismarine"
+  ],
+  "ingredients": {
+    "variantChildren": {
+      "secondary": 2,
+      "base": 3
+    }
+  },
+  "type": "pfm:dynamic_furniture"
+}

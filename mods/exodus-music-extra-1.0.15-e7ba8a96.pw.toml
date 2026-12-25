@@ -1,0 +1,8 @@
+name = "exodus-music-extra-1.0.15"
+filename = "exodus-music-extra-1.0.15.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lightninguy101/exodus-reborn-pack/releases/download/files/e7ba8a965215-exodus-music-extra-1.0.15.jar"
+hash-format = "sha1"
+hash = "e7ba8a9652159cfa6bdb74780a4dc3dda4a5e634"
